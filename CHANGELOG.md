@@ -1,3 +1,16 @@
+# Roblox Engineering Skills — histórico
+
+## v3.0.0 — Roblox Core (2026-12-24)
+
+- Unifica os cinco pontos de entrada (quatro da engenharia v2.6.0 e um da UI v1.4.0) em uma skill pública, sem dependências externas.
+- Reorganiza as 38 referências de origem; adiciona uma de implementação e design de sistemas, e um mapa de migração.
+- Centraliza controle de execução, evidência, Script Sync e autorização adaptativa N0–N4. Preserva a análise estática e a opção de testes manuais do usuário.
+- Adapta regras de UI para decisões condicionais (Scale/Offset, efeitos, responsividade, prévia e testes). Verifica documentação oficial de propriedades de UI e Script Sync sem presumir disponibilidade no Studio local.
+- Consolida distribuição e validação do manifesto, links e pacote; atualiza guias e protocolos de avaliação.
+- Histórico e releases anteriores permanecem. Não foram realizados testes de runtime/benchmark no Studio nem avaliação A/B do comportamento do Codex nesta migração.
+
+## Histórico anterior (preservado)
+
 # Changelog — v2.6.0 (2026-11-24)
 
 ## Validação adaptativa e autorização de testes
