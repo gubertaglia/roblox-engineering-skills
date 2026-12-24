@@ -1,0 +1,55 @@
+name: Validate and release Roblox Core
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate manifest, references and distribution
+        run: |
+          version="$(python3 -c 'import json; print(json.load(open("MANIFEST.json"))["version"])')"
+          python3 tools/validate_package.py --zip "$RUNNER_TEMP/roblox-engineering-skills-v$version.zip"
+
+  release:
+    needs: validate
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Publish exact validated version without replacing existing releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          version="$(python3 -c 'import json; print(json.load(open("MANIFEST.json"))["version"])')"
+          tag="v$version"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release $tag already exists; no replacement."
+            exit 0
+          fi
+          if git ls-remote --exit-code origin "refs/tags/$tag" >/dev/null 2>&1; then
+            echo "Tag $tag exists without a release; reconcile manually."
+            exit 1
+          fi
+          zip="$RUNNER_TEMP/roblox-engineering-skills-$tag.zip"
+          python3 tools/validate_package.py --zip "$zip"
+          gh release create "$tag" "$zip" --target "$GITHUB_SHA" --title "Roblox Core — $tag" --notes "Unificação das skills de engenharia e UI em \$roblox-core. Instale somente a pasta roblox-core e consulte MIGRATION.md. Validação estrutural e do ZIP realizada pelo workflow; testes comportamentais e benchmarks no Roblox Studio não executados." --latest

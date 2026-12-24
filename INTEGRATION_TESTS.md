@@ -1,3 +1,19 @@
+# Protocolo de integração — Roblox Core v3.0.0
+
+- Validação estrutural: na raiz, execute `python3 tools/validate_package.py`; opcionalmente `python3 tools/validate_package.py --zip caminho.zip` para construir e verificar uma distribuição.
+- Descoberta (usuário): confirmar apenas Roblox Core após a migração, com `SKILL.md`, metadados e referências disponíveis.
+- Tarefa estática com/sem MCP: confirmar roteamento por intenção, origem do Source, fallback sem Studio, referência pertinente e nenhum Play sem autorização.
+- Script Sync: verificar leitura/edição por fonte única, conflito de versões e árvore fora do sync.
+- UI: observar evidências existentes e, com autorização, os perfis pertinentes; sem prévia adicional, declarar visual não verificado.
+- Composição: testar Plan/Ponytail/Caveman somente quando ativos, e Core sozinho; nenhuma dependência obrigatória.
+- Autorização/negações: usar os casos C01–C14 em [EVALUATION_CASES.md](EVALUATION_CASES.md). Não ampliar runtime sem autorização.
+
+A CI valida estrutura e empacotamento; não valida resultados de jogo, cota, FPS ou comportamento da IA. As checagens de integração comportamental são propostas, não executadas nesta migração.
+
+## Histórico v2.6.0 e anteriores
+
+As instruções antigas sobre quantidade de skills e nomes do seletor são históricas; na v3 existe apenas `$roblox-core`. Preserve o cenário técnico ao adaptar.
+
 # Protocolo de integração v2.6.0 — Codex App + Roblox Studio MCP
 
 **Instalação reconhecida no ambiente do usuário:** capturas mostram **Roblox Systems Audit**, **Roblox Root Cause** e **Roblox Optimize** como **Arquivo local** no seletor `$`, após cópia para `%USERPROFILE%\.codex\skills`. Isso valida **descoberta local**, não a execução com o MCP ou as avaliações abaixo.

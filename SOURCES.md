@@ -1,3 +1,17 @@
+# Fontes — Roblox Core v3.0.0
+
+## Migração e conferência documental de 2026-12-24
+- Engenharia v2.6.0: https://github.com/gubertaglia/roblox-engineering-skills/tree/v2.6.0
+- UI v1.4.0: https://github.com/gubertaglia/roblox-ui-engineering/tree/3d331397e12983aaef2e4c06a7b1ea5b5c88e5bd
+- [Script Sync](https://create.roblox.com/docs/scripting/sync) — integração bidirecional e diretórios sincronizados.
+- [UIStroke](https://create.roblox.com/docs/reference/engine/classes/UIStroke) e [StrokeSizingMode](https://create.roblox.com/docs/reference/engine/enums/StrokeSizingMode) — espessura fixa/relativa.
+- [UIShadow](https://create.roblox.com/docs/reference/engine/classes/UIShadow) — propriedades e modos de sombra.
+- [UIGradient](https://create.roblox.com/docs/reference/engine/classes/UIGradient) — tipos, escala, repetição.
+- [Modificadores de aparência](https://create.roblox.com/docs/ui/appearance-modifiers) — recursos nativos.
+A documentação foi consultada para os contratos acima; não comprova disponibilidade no Studio alvo nem execução de casos de teste. Outras referências herdadas mantêm fontes e devem ser verificadas sob demanda quando uma decisão depender de API/feature incerta.
+
+## Histórico de fontes
+
 # Fontes de referência e verificação — v2.6.0 (2026-11-24)
 
 Estas páginas embasam o catálogo **condicional**; não garantem disponibilidade de APIs, habilidades Studio ou capacidades MCP na sessão do usuário. Sempre conferir versões, restrições de segurança e acesso real antes de executar.
@@ -137,11 +151,11 @@ Refinamentos operacionais derivados das adaptações manuais de prompts e prefer
 
 ## Motivação da v2.3.0
 
-Planejamento estratégico e compromissos de qualidade derivam do pedido do mantenedor e das referências técnicas já presentes, especialmente [núcleo de decisão](rbx-optimize/references/decision-kernel.md), [render e VFX](rbx-optimize/references/rendering-and-vfx.md) e [planejamento e trade-offs](rbx-optimize/references/performance-planning-and-tradeoffs.md). São critérios de engenharia, não novas APIs nem garantias oficiais. Nenhuma pesquisa externa ou medição de jogo foi realizada nesta atualização.
+Planejamento estratégico e compromissos de qualidade derivam do pedido do mantenedor e das referências técnicas já presentes, especialmente [núcleo de decisão](roblox-core/references/optimization/decision-kernel.md), [render e VFX](roblox-core/references/optimization/rendering-and-vfx.md) e [planejamento e trade-offs](roblox-core/references/optimization/performance-planning-and-tradeoffs.md). São critérios de engenharia, não novas APIs nem garantias oficiais. Nenhuma pesquisa externa ou medição de jogo foi realizada nesta atualização.
 
 ## Motivação da v2.4.0
 
-Avaliação do valor funcional, julgamento independente e limites consultivos decorrem das solicitações do mantenedor e do prompt de análise/diagnóstico/plano fornecido, combinados com as referências existentes de [planejamento e trade-offs](rbx-optimize/references/performance-planning-and-tradeoffs.md) e [contratos e arquitetura](rbx-audit/references/contracts-state-and-architecture.md). São heurísticas de engenharia, não novos fatos sobre APIs Roblox. Não houve pesquisa externa, teste comportamental ou medição de desempenho nesta atualização.
+Avaliação do valor funcional, julgamento independente e limites consultivos decorrem das solicitações do mantenedor e do prompt de análise/diagnóstico/plano fornecido, combinados com as referências existentes de [planejamento e trade-offs](roblox-core/references/optimization/performance-planning-and-tradeoffs.md) e [contratos e arquitetura](roblox-core/references/architecture/contracts-state-and-architecture.md). São heurísticas de engenharia, não novos fatos sobre APIs Roblox. Não houve pesquisa externa, teste comportamental ou medição de desempenho nesta atualização.
 
 ## Fontes específicas da v2.5.0
 
