@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "generated": "2026-12-24",
+  "generated": "2026-12-26",
   "based_on": [
     "roblox-engineering-skills@2.6.0",
     "roblox-ui-engineering@1.4.0"
@@ -11,10 +11,10 @@
     "EVALUATION_CASES.md": "38d0fc7088c3ea09b9b8da62258be9550695737fd1a7306418175318120525ef",
     "INSTALL_WINDOWS.md": "8c300604871dcf9eb4879a8c76d6568531ec1a5b11d80e0f08886e13e2865e8b",
     "INTEGRATION_TESTS.md": "55c30005bda4aa801abbaec1615b1c8ef5a79ceeeba2cb5b8097ce085bd546b6",
-    "MIGRATION.md": "747aba072b827b72a472527c250a0321589ca0ced2967bbf8e9ba8ad2592d51b",
-    "MIGRATION_MAP.md": "0c8da5ac0cfce209c9cb158026a0ef48b48ee963069261b68546477320268e18",
-    "README.md": "7e8099d1d13cf11ba3ad12457aca218add670de77ea3ba9d7e58d0c06459cb81",
-    "SOURCES.md": "39f8fcfb077e73c7d5a795bda35b8145688ff01ac1e96c72a6c32ef0a238e257",
+    "MIGRATION.md": "b5e301149d8f9f368b8f08ecd5bc4bdcbbb9949d98e69522627879b92d64caeb",
+    "MIGRATION_MAP.md": "4fce85023d1f8a86cbae2dcde0b5cd744a3290e47b7705beeb109dba84bb55e6",
+    "README.md": "fb18acb10791c7e1f6c891e97a6bdf4540784911f14ce6f6c846b01fcb024baa",
+    "SOURCES.md": "f11cffa1ab08eb7ec77cfdd3a1144a376128451918a4e12eea75b21e1b64be67",
     "roblox-core/SKILL.md": "8b1f22fda4622d580e9de079c0a437337766331ff946be537c970fd83ca2d07d",
     "roblox-core/agents/openai.yaml": "3e11e19ef172560532bbace58b880f07d3b843a2a6c0d0ca3f47c36f44a87cee",
     "roblox-core/references/architecture/audit-lenses.md": "13a9803bc3a7405cadd5378e0d45173c1095463db2ff6109c69ef8d88a1a3622",

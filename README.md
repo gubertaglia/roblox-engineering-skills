@@ -1,6 +1,6 @@
 # Roblox Core — Roblox Engineering Skills v3.0.0
 
-Uma skill modular para engenharia especializada em Roblox Studio e Luau: planejar, implementar, corrigir, diagnosticar, otimizar, auditar, revisar e criar/refinar UI. A v3.0.0 unifica rbx-audit, rbx-root-cause, rbx-optimize, rbx-review e [Roblox UI Engineering v1.4.0](https://github.com/gubertaglia/roblox-ui-engineering) em **`$roblox-core`**.
+Uma skill modular para engenharia especializada em Roblox Studio e Luau: planejar, implementar, corrigir, diagnosticar, otimizar, auditar, revisar e criar/refinar UI. A v3.0.0 unifica rbx-audit, rbx-root-cause, rbx-optimize, rbx-review e Roblox UI Engineering v1.4.0 ([referências de UI incorporadas](roblox-core/references/ui/)) em **`$roblox-core`**.
 
 ## Instalação
 Baixe a distribuição em [Releases](https://github.com/gubertaglia/roblox-engineering-skills/releases). Copie a pasta completa `roblox-core` para o diretório de skills reconhecido pelo seu Codex. Consulte [instalação Windows](INSTALL_WINDOWS.md) e [migração](MIGRATION.md). Não instale a raiz do repositório como skill.

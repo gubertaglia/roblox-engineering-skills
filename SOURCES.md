@@ -2,7 +2,7 @@
 
 ## Migração e conferência documental de 2026-12-24
 - Engenharia v2.6.0: https://github.com/gubertaglia/roblox-engineering-skills/tree/v2.6.0
-- UI v1.4.0: https://github.com/gubertaglia/roblox-ui-engineering/tree/3d331397e12983aaef2e4c06a7b1ea5b5c88e5bd
+- UI v1.4.0: origem histórica `roblox-ui-engineering@3d331397e12983aaef2e4c06a7b1ea5b5c88e5bd` (repositório independente não acessível no endereço original); consulte as [referências de UI incorporadas](roblox-core/references/ui/) e o [mapa de migração](MIGRATION_MAP.md).
 - [Script Sync](https://create.roblox.com/docs/scripting/sync) — integração bidirecional e diretórios sincronizados.
 - [UIStroke](https://create.roblox.com/docs/reference/engine/classes/UIStroke) e [StrokeSizingMode](https://create.roblox.com/docs/reference/engine/enums/StrokeSizingMode) — espessura fixa/relativa.
 - [UIShadow](https://create.roblox.com/docs/reference/engine/classes/UIShadow) — propriedades e modos de sombra.

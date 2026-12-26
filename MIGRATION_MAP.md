@@ -43,4 +43,4 @@
 | `roblox-ui-engineering@1.4.0/references/propriedades-e-conversao.md` | [propriedades-e-conversao.md](roblox-core/references/ui/propriedades-e-conversao.md) |
 | `roblox-ui-engineering@1.4.0/references/studio-verificacao.md` | [studio-verificacao.md](roblox-core/references/ui/studio-verificacao.md) |
 
-Os cinco pontos de entrada foram consolidados em [roblox-core/SKILL.md](roblox-core/SKILL.md); suas políticas comuns e fluxos foram incorporados ao núcleo e aos domínios. A antiga distribuição continua disponível na release v2.6.0; o repositório UI original permanece intacto.
+Os cinco pontos de entrada foram consolidados em [roblox-core/SKILL.md](roblox-core/SKILL.md); suas políticas comuns e fluxos foram incorporados ao núcleo e aos domínios. A distribuição de engenharia anterior continua disponível na release v2.6.0. As seis referências de UI foram incorporadas aos destinos indicados acima; para restaurar a skill de UI independente, é necessária uma cópia anterior, pois o repositório original não está acessível no endereço anterior.
